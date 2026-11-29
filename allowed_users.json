@@ -1,13 +1,9 @@
 {
   "allowedUsers": [
-    "v1adlenn",
-    "Mariachi",
-    "chubzarik_dota"
+    "5252amber"
   ],
   "adminUsers": [
-    "v1adlenn",
-    "Mariachi",
-    "chubzarik_dota"
+  "5252amber"
   ],
   "description": "Список разрешенных пользователей для MMR виджета. Добавьте никнеймы стримеров, которым разрешено использовать виджет."
 } 
